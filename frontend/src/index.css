@@ -1,0 +1,23 @@
+/* Reset defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body background and font */
+body {
+  background: #f5f7fa; /* light gray background */
+  color: #222;          /* dark text */
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding-top: 40px;
+}
+
+/* Make sure list bullets are nice and clean */
+li {
+  list-style-type: none;
+}
